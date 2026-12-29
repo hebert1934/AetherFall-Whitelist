@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#160f25">
+    <meta name="description" content="Registro de Recém-Chegados — Whitelist oficial do AetherFall Cobblemon.">
+    <title>AetherFall Cobblemon | Registro de Recém-Chegados</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="config.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="site-header">
+        <a class="brand" href="#inicio" aria-label="AetherFall, início">
+            <span class="brand-mark">✦</span>
+            <span><strong>AETHERFALL</strong><small>COBBLEMON ROLEPLAY</small></span>
+        </a>
+        <span class="header-seal">REGISTRO OFICIAL <i>✧</i></span>
+    </header>
+
+    <main id="inicio">
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow"><span></span> AS PORTAS DE HELIKE ESTÃO ABERTAS <span></span></p>
+                <h1>Registro de<br><em>Recém-Chegados</em></h1>
+                <p class="hero-copy">Helike caiu. As antigas entidades permanecem em silêncio, e os Sete Guardiões continuam a observar este mundo. Agora, novos indivíduos procuram atravessar os limites de AetherFall. Antes de receber sua permissão, será necessário demonstrar conhecimento, responsabilidade e compreensão das regras que mantêm este mundo em equilíbrio. <em>Responda com sinceridade. Seu caminho começa aqui.</em></p>
+                <a class="scroll-link" href="#inscricao">INICIAR REGISTRO <span>↓</span></a>
+            </div>
+            <div class="hero-orbit orbit-a"></div>
+            <div class="hero-orbit orbit-b"></div>
+            <div class="hero-sigil" aria-hidden="true">
+                <div class="sigil-ring"></div><div class="sigil-inner">✧</div>
+                <span class="sigil-north">✦</span><span class="sigil-south">✦</span>
+            </div>
+            <div class="hero-bottom-line"></div>
+        </section>
+
+        <section class="lore-strip">
+            <div class="lore-symbol">❖</div>
+            <p><strong>HELIKE, A CIDADE SUBMERSA.</strong> Uma lembrança de um mundo que acreditou conhecer a paz. Agora, as entidades observam e os Sete Guardiões preservam o equilíbrio.</p>
+            <div class="lore-symbol">❖</div>
+        </section>
+
+        <section class="form-section" id="inscricao">
+            <div class="section-heading">
+                <p class="eyebrow">DOCUMENTO DE ADMISSÃO · AETHERFALL</p>
+                <h2>Que sua história seja <em>registrada.</em></h2>
+                <p>Preencha cada capítulo com atenção. Campos marcados com * são obrigatórios.</p>
+            </div>
+
+            <div class="form-shell">
+                <aside class="chapter-sidebar">
+                    <div class="sidebar-top"><span class="mini-seal">✧</span><span>ÍNDICE DO REGISTRO</span></div>
+                    <nav class="chapter-nav" aria-label="Capítulos da inscrição">
+                        <button class="chapter-link active" type="button" data-go="0"><b>I</b><span><strong>Identificação</strong><small>Quem está chegando?</small></span><i>✦</i></button>
+                        <button class="chapter-link" type="button" data-go="1"><b>II</b><span><strong>Conhecimento</strong><small>As regras deste mundo</small></span><i>✦</i></button>
+                        <button class="chapter-link" type="button" data-go="2"><b>III</b><span><strong>Julgamento</strong><small>Decisões durante o RP</small></span><i>✦</i></button>
+                        <button class="chapter-link" type="button" data-go="3"><b>IV</b><span><strong>Personagem</strong><small>A história que você traz</small></span><i>✦</i></button>
+                        <button class="chapter-link" type="button" data-go="4"><b>V</b><span><strong>Juramento</strong><small>Seu compromisso</small></span><i>✦</i></button>
+                    </nav>
+                    <div class="sidebar-note"><span>✧</span><p>“O caminho que você seguirá pertence somente a você.”</p><small>— REGISTROS DE AETHERFALL</small></div>
+                </aside>
+
+                <form id="whitelistForm" class="form-card" novalidate>
+                    <div class="form-card-top"><span id="chapterKicker">CAPÍTULO I · IDENTIFICAÇÃO</span><span id="stepCounter">01 / 05</span></div>
+                    <div class="progress-track"><div id="progressBar" class="progress-fill"></div></div>
+
+                    <section class="chapter-panel active" data-panel="0">
+                        <div class="chapter-title"><span class="chapter-number">I</span><div><p>PRIMEIRO REGISTRO</p><h3>Identificação do Recém-Chegado</h3></div></div>
+                        <p class="chapter-intro">Antes de conhecer seu personagem, precisamos saber quem está diante dos portões.</p>
+                        <div class="field-grid">
+                            <label class="field"><span>Qual é o seu nickname do Minecraft? <b>*</b></span><input name="minecraft_nick" required maxlength="32" placeholder="Seu nickname no jogo"></label>
+                            <label class="field"><span>Qual é o seu usuário do Discord? (Não é o nome) <b>*</b></span><input name="discord_user" required maxlength="80" placeholder="Seu @ ou nome de usuário"></label>
+                            <label class="field"><span>Sua idade? <b>*</b></span><input name="age" required type="number" min="13" max="99" placeholder="Sua idade"></label>
+                            <label class="field"><span>Já participou de algum servidor de RP de Minecraft? <b>*</b></span><select name="rp_experience" required><option value="">Selecione uma opção</option><option value="Sim">Sim</option><option value="Não">Não</option></select></label>
+                        </div>
+                        <label class="field"><span>Se sua resposta foi “Sim”, de qual servidor participou?</span><input name="previous_rp_server" maxlength="180" placeholder="Nome do servidor (opcional)"></label>
+                        <label class="field"><span>Quanto tempo pretende dedicar ao servidor? <b>*</b></span><input name="availability" required maxlength="180" placeholder="Ex.: 2 horas por dia; finais de semana; horários variados..."></label>
+                        <div class="info-note"><span>✧</span> Suas informações serão utilizadas pela equipe apenas para avaliar e administrar sua inscrição.</div>
+                    </section>
+
+                    <section class="chapter-panel" data-panel="1">
+                        <div class="chapter-title"><span class="chapter-number">II</span><div><p>LEIS DESTE MUNDO</p><h3>Conhecimento das Regras</h3></div></div>
+                        <p class="chapter-intro">Um bom intérprete conhece os limites entre sua vontade e a liberdade dos demais.</p>
+                        <label class="field"><span>1. O que é Powergaming? <b>*</b></span><textarea name="powergaming" required rows="3" placeholder="Explique com suas palavras..."></textarea></label>
+                        <label class="field"><span>2. O que é Metagaming? <b>*</b></span><textarea name="metagaming" required rows="3" placeholder="Explique com suas palavras..."></textarea></label>
+                        <label class="field"><span>3. Selecione uma opção sobre o que é “Combat Logging”. <b>*</b></span><select name="combat_logging" required><option value="">Selecione a resposta correta</option><option>Utilizar Pokémon durante uma batalha.</option><option>Desconectar para evitar consequências de um combate ou situação de RP.</option><option>Registrar uma batalha.</option><option>Participar de um torneio.</option></select></label>
+                        <label class="field"><span>4. Selecione uma opção sobre o que é “RDM”. <b>*</b></span><select name="rdm" required><option value="">Selecione a resposta correta</option><option>Participar de uma batalha combinada.</option><option>Defender uma cidade.</option><option>Atacar ou matar personagens sem justificativa ou contexto de RP.</option><option>Treinar Pokémon.</option></select></label>
+                    </section>
+
+                    <section class="chapter-panel" data-panel="2">
+                        <div class="chapter-title"><span class="chapter-number">III</span><div><p>PROVA DE CONDUTA</p><h3>O Julgamento</h3></div></div>
+                        <p class="chapter-intro">Aqui você tem que ser mais sincero e detalhado para a gente entender que personalidade você é dentro do jogo.</p>
+                        <label class="field"><span>1. Você descobre pelo Discord (ou outro meio de comunicação) que outro jogador está planejando atacar sua cidade, mas seu personagem não sabe disso. O que faria? <b>*</b></span><textarea name="scenario_metagaming" required rows="4" placeholder="Descreva como agiria..."></textarea></label>
+                        <label class="field"><span>2. Um jogador tenta roubar seu Pokémon sem permitir qualquer reação. Como você lidaria com a situação? <b>*</b></span><textarea name="scenario_theft" required rows="4" placeholder="Descreva como conduziria a situação..."></textarea></label>
+                        <label class="field"><span>3. Sua conexão cai durante uma situação importante de RP. O que faria ao retornar? <b>*</b></span><textarea name="scenario_disconnect" required rows="4" placeholder="Descreva sua atitude..."></textarea></label>
+                    </section>
+
+                    <section class="chapter-panel" data-panel="3">
+                        <div class="chapter-title"><span class="chapter-number">IV</span><div><p>IDENTIDADE E MEMÓRIA</p><h3>Registro de Personagem</h3></div></div>
+                        <p class="chapter-intro">Está na hora de saber quem é que você vai interpretar.</p>
+                        <div class="field-grid">
+                            <label class="field"><span>Nome do seu personagem <b>*</b></span><input name="character_name" required maxlength="70" placeholder="Nome do personagem"></label>
+                            <label class="field"><span>Idade de seu personagem <b>*</b></span><input name="character_age" required maxlength="30" placeholder="Idade ou faixa etária"></label>
+                        </div>
+                        <label class="field"><span>Origem de seu personagem (a história do seu passado) <b>*</b></span><textarea name="character_backstory" required rows="5" placeholder="Conte a origem e o passado do personagem..."></textarea></label>
+                        <label class="field"><span>Personalidade <b>*</b></span><textarea name="character_personality" required rows="3" placeholder="Como ele pensa, age e se relaciona?"></textarea></label>
+                        <label class="field"><span>Como conseguiu chegar a AetherFall? <b>*</b></span><textarea name="arrival_reason" required rows="3" placeholder="O que o trouxe até este lugar?"></textarea></label>
+                        <label class="field"><span>Qual seu maior objetivo?</span><textarea name="character_objective" rows="3" placeholder="O que seu personagem deseja alcançar?"></textarea></label>
+                        <label class="field"><span>Qual é sua relação com os Pokémon? <b>*</b></span><textarea name="pokemon_relationship" required rows="3" placeholder="Como seu personagem vê e se relaciona com os Pokémon?"></textarea></label>
+                        <label class="field"><span>Existe algum segredo, medo ou conflito pessoal que pretende desenvolver durante o RP? <b>*</b></span><textarea name="character_secret" required rows="3" placeholder="Conte o que deseja explorar na história..."></textarea></label>
+                    </section>
+
+                    <section class="chapter-panel" data-panel="4">
+                        <div class="chapter-title"><span class="chapter-number">V</span><div><p>COMPROMISSO FINAL</p><h3>O Juramento do Recém-Chegado</h3></div></div>
+                        <p class="chapter-intro">Todo recém-chegado deve compreender que suas escolhas afetam as histórias daqueles que caminham ao seu lado.</p>
+                        <div class="oath-scroll"><span class="oath-flourish">✧</span><p>“Que minhas escolhas não perturbem o equilíbrio deste mundo. Que eu respeite aqueles que compartilham esta jornada e permita que cada história seja escrita com liberdade.”</p><small>JURAMENTO DOS RECÉM-CHEGADOS</small></div>
+                        <label class="check-field"><input type="checkbox" name="oath" value="Li e compreendi as regras do servidor." required><span>Li e compreendi as regras do servidor. <b>*</b></span></label>
+                        <label class="check-field"><input type="checkbox" name="oath" value="Entendo que Powergaming e Metagaming são práticas proibidas." required><span>Entendo que Powergaming e Metagaming são práticas proibidas. <b>*</b></span></label>
+                        <label class="check-field"><input type="checkbox" name="oath" value="Comprometo-me a respeitar os demais jogadores e suas interpretações." required><span>Comprometo-me a respeitar os demais jogadores e suas interpretações. <b>*</b></span></label>
+                        <label class="check-field"><input type="checkbox" name="oath" value="Entendo que meu personagem não possui controle sobre outros personagens ou acontecimentos." required><span>Entendo que meu personagem não possui controle sobre outros personagens ou acontecimentos. <b>*</b></span></label>
+                        <label class="check-field"><input type="checkbox" name="oath" value="Estou ciente de que o descumprimento das regras pode resultar em punições." required><span>Estou ciente de que o descumprimento das regras pode resultar em punições. <b>*</b></span></label>
+                        <div class="final-message"><span>✦</span><h4>As portas de AetherFall estão abertas.</h4><p>O caminho que você seguirá pertence somente a você.</p><small>BOA SORTE, RECÉM-CHEGADO.</small></div>
+                    </section>
+
+                    <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+                    <div class="form-actions">
+                        <button id="backBtn" class="btn btn-quiet" type="button" disabled>← VOLTAR</button>
+                        <button id="nextBtn" class="btn btn-primary" type="button">PRÓXIMO CAPÍTULO <span>→</span></button>
+                        <button id="submitBtn" class="btn btn-primary" type="submit" hidden>ENVIAR INSCRIÇÃO <span>✧</span></button>
+                    </div>
+                    <p class="privacy-note">Ao enviar, suas respostas serão encaminhadas ao Google Forms para avaliação da equipe de AetherFall. A confirmação definitiva pode ser verificada na aba “Respostas” do formulário.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-star">✧</div><strong>AETHERFALL <span>COBBLEMON</span></strong>
+        <p>Que o equilíbrio permaneça. Que sua história floresça.</p>
+        <small>WHITELIST OFICIAL · REGISTRO DE RECÉM-CHEGADOS</small>
+    </footer>
+    <iframe name="googleFormTarget" id="googleFormTarget" title="Destino de envio do formulário" class="hidden-frame"></iframe>
+</body>
+</html>
